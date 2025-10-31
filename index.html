@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RMFN Web Design — Dorchester, Dorset</title>
+  <meta name="description" content="RMFN Web Design — Professional, local and modern websites for Dorchester & Dorset small businesses." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#0b6eff" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="RMFN Web Design home">
+        <span class="logo-text">RMFN Web Design</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-controls="nav" aria-expanded="false" aria-label="Open menu">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>RMFN Web Design</h1>
+          <p class="lead">Professional, local and modern websites for Dorchester & Dorset small businesses.</p>
+          <p class="muted">Mobile-friendly, affordable, and built to turn visitors into customers.</p>
+          <p class="hero-ctas">
+            <a class="btn btn-primary" href="#contact">Get a free design preview</a>
+            <a class="btn btn-ghost" href="#portfolio">See sample work</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <h2>Services</h2>
+        <p class="section-sub">Everything a local business needs to win online</p>
+        <div class="grid grid-3">
+          <article class="card service">
+            <h3>Website Design</h3>
+            <p>Custom, responsive sites that look great on phones and desktops — focused on conversion.</p>
+          </article>
+          <article class="card service">
+            <h3>Local SEO & Google</h3>
+            <p>Google My Business guidance, on-page SEO and local optimisations so customers find you.</p>
+          </article>
+          <article class="card service">
+            <h3>Maintenance & Hosting</h3>
+            <p>Fast reliable hosting, secure updates and backups — so you can focus on your business.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="portfolio">
+      <div class="container">
+        <h2>Sample projects</h2>
+        <p class="section-sub">Examples you can show to your clients</p>
+        <div class="grid grid-3 gallery">
+          <figure class="thumb">
+            <img src="https://via.placeholder.com/800x500?text=Local+Cafe+Website" alt="Sample project - Local cafe website">
+            <figcaption>Local café — menu & bookings</figcaption>
+          </figure>
+          <figure class="thumb">
+            <img src="https://via.placeholder.com/800x500?text=Trades+Website" alt="Sample project - Trades website">
+            <figcaption>Tradesman — services & contact</figcaption>
+          </figure>
+          <figure class="thumb">
+            <img src="https://via.placeholder.com/800x500?text=Salon+Website" alt="Sample project - Salon website">
+            <figcaption>Salon — appointments & gallery</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2>About RMFN Web Design</h2>
+        <p class="section-sub">Local web design rooted in Dorset</p>
+        <div class="grid grid-2">
+          <div>
+            <p><strong>RMFN Web Design</strong> creates modern, reliable websites for small businesses across Dorchester and Dorset. We focus on clear design, easy navigation and ensuring your customers can call, book, or visit with one click.</p>
+            <p>Every site is built to be mobile-first, fast to load and simple to update. If you need help with local search, Google listings, or ongoing maintenance, we provide straightforward packages tailored to local businesses.</p>
+          </div>
+          <aside class="card contact-summary">
+            <h3>Quick facts</h3>
+            <ul>
+              <li>Based in Dorchester, Dorset</li>
+              <li>Fast turnaround for small sites</li>
+              <li>Clear, affordable pricing options</li>
+            </ul>
+            <p class="small muted">Email: <a href="mailto:RMFNWebDesign@gmail.com">RMFNWebDesign@gmail.com</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="contact">
+      <div class="container">
+        <h2>Contact & Free Preview</h2>
+        <p class="section-sub">Tell me about your business — I’ll send a free design preview.</p>
+        <div class="grid grid-2 contact-grid">
+          <div>
+            <h3>Based in Dorset</h3>
+            <div class="map-wrap">
+              <iframe
+                title="Map showing Dorchester, Dorset"
+                src="https://www.google.com/maps?q=Dorchester,+Dorset,+England&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <p class="small muted">Serving Dorchester & surrounding Dorset areas.</p>
+          </div>
+          <form id="contact-form" class="card contact-form"
+                action="mailto:RMFNWebDesign@gmail.com"
+                method="post" enctype="text/plain">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" required>
+            <label for="business">Business name</label>
+            <input id="business" name="business" type="text" required>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+            <label for="message">Message / Brief</label>
+            <textarea id="message" name="message" rows="5" required placeholder="e.g. I need a 3-page site, opening times, and contact form."></textarea>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send message</button>
+              <button class="btn btn-ghost" type="button" id="form-demo">Demo submit</button>
+            </div>
+            <p class="small muted">Or email directly: <a href="mailto:RMFNWebDesign@gmail.com">RMFNWebDesign@gmail.com</a></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> RMFN Web Design — Dorchester, Dorset</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
